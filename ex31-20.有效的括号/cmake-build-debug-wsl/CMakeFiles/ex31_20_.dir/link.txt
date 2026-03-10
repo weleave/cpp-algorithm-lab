@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex31_20_.dir/main.cpp.o -o ex31_20_ 

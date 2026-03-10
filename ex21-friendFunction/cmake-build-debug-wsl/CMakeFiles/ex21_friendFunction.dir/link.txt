@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex21_friendFunction.dir/main.cpp.o CMakeFiles/ex21_friendFunction.dir/add.cpp.o CMakeFiles/ex21_friendFunction.dir/utils.cpp.o CMakeFiles/ex21_friendFunction.dir/A.cpp.o -o ex21_friendFunction 

@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex18_enum.dir/main.cpp.o -o ex18_enum 

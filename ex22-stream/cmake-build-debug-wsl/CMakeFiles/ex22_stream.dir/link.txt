@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex22_stream.dir/main.cpp.o CMakeFiles/ex22_stream.dir/test.cpp.o -o ex22_stream 

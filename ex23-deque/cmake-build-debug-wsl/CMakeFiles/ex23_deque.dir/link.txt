@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex23_deque.dir/main.cpp.o CMakeFiles/ex23_deque.dir/Mdeque2D.cpp.o -o ex23_deque 

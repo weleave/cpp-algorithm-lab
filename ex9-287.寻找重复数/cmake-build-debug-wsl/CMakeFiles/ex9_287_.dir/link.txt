@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex9_287_.dir/main.cpp.o -o ex9_287_ 

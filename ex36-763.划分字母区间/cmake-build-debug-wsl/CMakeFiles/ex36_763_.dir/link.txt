@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex36_763_.dir/main.cpp.o -o ex36_763_ 

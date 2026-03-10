@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex10_64_.dir/main.cpp.o -o ex10_64_ 

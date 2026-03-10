@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/ex26_51_N.dir/main.cpp.o -o ex26_51_N 
